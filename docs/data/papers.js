@@ -706,7 +706,7 @@ window.CWM_PAPERS = [
     venue: "arXiv 26.11",
     date: "2026-11-17",
     category: "extended",
-    subcategory: "Executable 3D & Mesh",
+    subcategory: "Code-Driven Video & Game",
     stars: 113,
     repo: "yfChang-cv/MAVE",
     summary: "从电影镜头逆向重建可编辑的 3D 低模 Blockout（含相机、角色与场景布局），并发布 MAVEBench 与 MAVEData-3K 数据集。",
