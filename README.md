@@ -1,6 +1,6 @@
 # Awesome Code World Models
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Project Page](https://img.shields.io/badge/GitHub%20Pages-Visual%20Gallery-2563eb?logo=githubpages&logoColor=white)](https://kj-chen666.github.io/Awesome-Code-World-Models/)
 
 > A curated list of **Code World Models (CWM)**, datasets, benchmarks, and agentic 3D/video pipelines that decouple executable world state from generative visual rendering.
 
