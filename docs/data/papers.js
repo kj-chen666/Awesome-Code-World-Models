@@ -1,6 +1,6 @@
 window.CWM_META = {
   repoUrl: "https://github.com/kj-chen666/Awesome-Code-World-Models",
-  updatedAt: "2026-11-30"
+  updatedAt: "2026-12-01"
 };
 
 window.CWM_PAPERS = [
@@ -221,6 +221,43 @@ window.CWM_PAPERS = [
     }
   },
   {
+    id: "cocode-world",
+    name: "CoCode-World",
+    title: "CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models",
+    venue: "arXiv 26.11",
+    date: "2026-11-11",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: 1,
+    repo: "IApple233/CoCode-World",
+    summary: "面向多人交互世界模型的共享 3D Proxy 框架，让不同视角与遮挡条件下的多名玩家观测在共享实体几何与外观上保持一致。",
+    cover: "assets/covers/cocode-world.jpg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.15602",
+      code: "https://github.com/IApple233/CoCode-World",
+      project: "https://iapple233.github.io/CCW/"
+    }
+  },
+  {
+    id: "anygamerenderer",
+    name: "AnyGameRenderer",
+    title: "AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark",
+    venue: "arXiv 26.10",
+    date: "2026-10-22",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: 57,
+    repo: "AlayaLab/AnyGameRenderer",
+    summary: "基于 MiniMax-H3（33B）LoRA 的跨品类游戏通用神经渲染器，可将 Agent 编写的灰盒/线框程序美术渲染为实体一致的高保真多风格画面。",
+    cover: "assets/covers/anygamerenderer.jpg",
+    links: {
+      paper: "https://arxiv.org/abs/2610.31466",
+      code: "https://github.com/AlayaLab/AnyGameRenderer",
+      project: "https://alaya-lab.github.io/AnyGameRenderer/",
+      model: "https://huggingface.co/AlayaLab/AnyGameRenderer"
+    }
+  },
+  {
     id: "solarrenderer",
     name: "SolarRenderer",
     title: "SolarRenderer: Few-Step Generative Reference Rendering",
@@ -364,7 +401,26 @@ window.CWM_PAPERS = [
     }
   },
 
-  // ===================== DATASETS & BENCHMARKS (13) =====================
+  // ===================== DATASETS & BENCHMARKS (14) =====================
+  {
+    id: "frontiervideobench",
+    name: "FrontierVideo",
+    title: "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+    venue: "arXiv 26.11",
+    date: "2026-11-29",
+    category: "benchmarks",
+    subcategory: "Benchmarks",
+    stars: 217,
+    repo: "FrontierVideo/FrontierVideo",
+    summary: "包含 100 项专业级视频制作任务（视觉复刻、素材剪辑、运动融合、3D 运镜与剧本实现），系统评测 Coding Agent 编写可执行代码生产视频的能力。",
+    cover: "assets/covers/frontiervideobench.jpg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.39988",
+      code: "https://github.com/FrontierVideo/FrontierVideo",
+      project: "https://frontiervideo.github.io/",
+      dataset: "https://huggingface.co/datasets/FrontierVideo/frontiervideo-media-public"
+    }
+  },
   {
     id: "habi-12k",
     name: "HABI-12K",
