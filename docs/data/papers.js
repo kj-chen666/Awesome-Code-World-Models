@@ -4,7 +4,23 @@ window.CWM_META = {
 };
 
 window.CWM_PAPERS = [
-  // ===================== CORE PARADIGM: CODE WORLD MODELS (20) =====================
+  // ===================== CORE PARADIGM: CODE WORLD MODELS (23) =====================
+  {
+    id: "fastcwm",
+    name: "FastCWM",
+    title: "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+    venue: "arXiv 26.12",
+    date: "2026-12-01",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: null,
+    summary: "提出按 17 帧因果 chunk 同步的流式代码世界模型，支持在数秒内中途响应用户编辑而无需重算历史前缀，并让代码策略从自身渲染反馈中闭环学习。",
+    cover: "assets/covers/fastcwm.jpg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.01144"
+    }
+  },
   {
     id: "mundo",
     name: "Mundo",
