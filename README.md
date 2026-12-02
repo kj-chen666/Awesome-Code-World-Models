@@ -28,6 +28,7 @@ If you find missing papers, benchmarks, or repositories, **feel free to open an 
 
 ### 2026
 - **FastCWM**: Streaming Code World Models That Learn from Their Own Renders. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.01144)]
+- **VideoRSI**: Verifiable Self-Improvement for Code-to-Video Generation. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.38151)]
 - **Mundo**: Towards Customizable World Models. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.37932)] [[Code](https://github.com/Luo-Yihang/Mundo)] [[Project](https://mundo-world-model.github.io/)] [[Blog](https://huggingface.co/blog/Luo-Yihang/mundo-world-model)]
 - **MemoRenderer**: Code-Driven Generative World Rendering with Geometry-Aligned Memory. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.37359)] [[Code](https://github.com/DanTargaryen/MemoRenderer)] [[Project](https://dantargaryen.github.io/memorenderer-project-page/)]
 - **EnRealWorld**: 4D World Creation as Agentic Engineering. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.36327)] [[Code](https://github.com/ZihanGuo1024/EnRealWorld)] [[Project](https://zihanguo1024.github.io/EnRealWorld/)]

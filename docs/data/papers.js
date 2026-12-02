@@ -4,7 +4,7 @@ window.CWM_META = {
 };
 
 window.CWM_PAPERS = [
-  // ===================== CORE PARADIGM: CODE WORLD MODELS (23) =====================
+  // ===================== CORE PARADIGM: CODE WORLD MODELS (24) =====================
   {
     id: "fastcwm",
     name: "FastCWM",
@@ -19,6 +19,22 @@ window.CWM_PAPERS = [
     cover: "assets/covers/fastcwm.jpg",
     links: {
       paper: "https://arxiv.org/abs/2612.01144"
+    }
+  },
+  {
+    id: "videorsi",
+    name: "VideoRSI",
+    title: "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    venue: "arXiv 26.11",
+    date: "2026-11-27",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: null,
+    summary: "针对“LLM 编写 3D 场景程序 + 视频模型写实渲染”范式，在程序执行层维护统一 4D 物体与相机状态并校验时空约束，实现可验证的自迭代提升。",
+    cover: "assets/covers/video-rs.jpg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.38151"
     }
   },
   {
