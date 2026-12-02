@@ -1,6 +1,6 @@
 window.CWM_META = {
   repoUrl: "https://github.com/kj-chen666/Awesome-Code-World-Models",
-  updatedAt: "2026-12-01"
+  updatedAt: "2026-12-02"
 };
 
 window.CWM_PAPERS = [
@@ -401,7 +401,25 @@ window.CWM_PAPERS = [
     }
   },
 
-  // ===================== DATASETS & BENCHMARKS (14) =====================
+  // ===================== DATASETS & BENCHMARKS (15) =====================
+  {
+    id: "previsworld",
+    name: "PrevisWorld",
+    title: "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+    venue: "Preprint 26.12",
+    date: "2026-12-01",
+    category: "benchmarks",
+    subcategory: "Benchmarks",
+    stars: 3,
+    repo: "PrevisWorld/PrevisWorld",
+    summary: "包含 615 项任务，面向“Blender 三级抽象 3D 预演（Blockout / Structured / Detailed）→ 代理转视频 → 成片质量”全链路评测 8 个代码智能体与 6 个全参考视频模型。",
+    cover: "assets/covers/previsworld.jpg",
+    links: {
+      paper: "https://github.com/PrevisWorld/PrevisWorld/blob/main/docs/PrevisWorld.pdf",
+      code: "https://github.com/PrevisWorld/PrevisWorld",
+      project: "https://previsworld.github.io/"
+    }
+  },
   {
     id: "frontiervideobench",
     name: "FrontierVideo",

@@ -54,6 +54,7 @@ If you find missing papers, benchmarks, or repositories, **feel free to open an 
 
 ## 📊 Datasets & Benchmarks
 
+- **PrevisWorld**: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization. **`Preprint 26.12`** [[Paper](https://github.com/PrevisWorld/PrevisWorld/blob/main/docs/PrevisWorld.pdf)] [[Code](https://github.com/PrevisWorld/PrevisWorld)] [[Project](https://previsworld.github.io/)]
 - **FrontierVideo (FrontierVideoBench)**: Benchmarking Coding Agents for Professional Video Production. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.39988)] [[Code](https://github.com/FrontierVideo/FrontierVideo)] [[Project](https://frontiervideo.github.io/)] [[Dataset](https://huggingface.co/datasets/FrontierVideo/frontiervideo-media-public)]
 - **HABI-12K**: A Synthetic Indoor World Dataset. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.37118)] [[Code](https://github.com/Inception3D/HABI-12K)] [[Project](https://sibo2rr.github.io/HABI-12K)] [[Dataset](https://huggingface.co/datasets/Inception3D/HABI-12K)]
 - **ReelCodeBench**: Can Frontier LLMs Edit What They Rebuild? **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.36565)] [[Code](https://github.com/mrakas/reelcode)] [[Project](https://mrakas.github.io/reelcode)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)]
