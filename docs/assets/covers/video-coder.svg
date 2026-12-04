@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0d2b"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <g transform="translate(565, 115)" opacity="0.22" fill="none" stroke="#e879f9" stroke-width="2.2">
+    <polygon points="85,0 170,48 170,144 85,192 0,144 0,48"/>
+    <polyline points="0,48 85,96 170,48"/>
+    <line x1="85" y1="96" x2="85" y2="192"/>
+  </g>
+  <rect x="52" y="138" width="56" height="5" rx="2.5" fill="#e879f9"/>
+  <text x="52" y="218" fill="#ffffff" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Video-Coder</text>
+  <text x="52" y="268" fill="#e2e8f0" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="500">Blender Draft Video + Agentic RL</text>
+  <rect x="52" y="340" width="470" height="42" rx="10" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="72" y="367" fill="#e879f9" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="600">CODE-DRIVEN VIDEO · arXiv:2611.09894</text>
+</svg>
