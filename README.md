@@ -103,6 +103,7 @@ If you find missing papers, benchmarks, or repositories, **feel free to open an 
 - **MeshAxiom**: An Agent-Native 3D Foundation Stack for Programmable Worlds. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.36484)] [[Code](https://github.com/AlayaLab/MeshAxiom)] [[Project](https://alaya-lab.github.io/MeshAxiom/)] [[Model](https://huggingface.co/AlayaLab/MeshAxiom-Base)]
 - **SemProxy**: Semantic 3D Proxies for Controllable Agentic 3D Modeling. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.34414)]
 - **3DCodeFactory**: Scaling Training Data for 3D Code Agents. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.28783)] [[Code](https://github.com/3DCodeFactory/3DCodeFactory)] [[Dataset](https://huggingface.co/datasets/3DCodeFactory/3DCodeFactory)]
+- **SceneAnything**: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.25340)]
 - **BlenderFORGE**: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs. **`NeurIPS 26 / arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.10768)] [[Code](https://github.com/SenseTime-FVG/BlenderFORGE)]
 - **3DCodeVerse**: Exploring 3D Worlds as Code. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.22341)] [[Code](https://github.com/gaoypeng/3dcodeverse)]
 - **Procedura**: Agentic 3D Modeling with Procedural Control. **`arXiv 26.08`** [[Paper](https://arxiv.org/abs/2608.26238)] [[Code](https://github.com/SpatiaOS/Procedura)] [[Project](https://spatiaos.github.io/projects/procedura/)]

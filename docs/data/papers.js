@@ -1,6 +1,6 @@
 window.CWM_META = {
   repoUrl: "https://github.com/kj-chen666/Awesome-Code-World-Models",
-  updatedAt: "2026-12-04"
+  updatedAt: "2026-12-08"
 };
 
 window.CWM_PAPERS = [
@@ -836,7 +836,7 @@ window.CWM_PAPERS = [
     }
   },
 
-  // ===================== EXTENDED DIRECTIONS (15) =====================
+  // ===================== EXTENDED DIRECTIONS (16) =====================
   {
     id: "wrap",
     name: "WRAP",
@@ -972,6 +972,22 @@ window.CWM_PAPERS = [
       paper: "https://arxiv.org/abs/2611.28783",
       code: "https://github.com/3DCodeFactory/3DCodeFactory",
       dataset: "https://huggingface.co/datasets/3DCodeFactory/3DCodeFactory"
+    }
+  },
+  {
+    id: "sceneanything",
+    name: "SceneAnything",
+    title: "SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video",
+    venue: "arXiv 26.11",
+    date: "2026-11-19",
+    category: "extended",
+    subcategory: "Executable 3D & Mesh",
+    stars: null,
+    repo: null,
+    summary: "NVIDIA 提出的单视频大规模可编辑 3D 网格场景智能体重建系统：通过软件 Harness 协调视觉先验、Scene-owner / Author / Judge 多智能体与分层 LOD 策略，编写参数化 Blender 脚本闭环构建完整场景。",
+    cover: "assets/covers/sceneanything.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.25340"
     }
   },
   {
