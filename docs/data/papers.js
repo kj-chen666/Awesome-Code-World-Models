@@ -1,10 +1,63 @@
 window.CWM_META = {
   repoUrl: "https://github.com/kj-chen666/Awesome-Code-World-Models",
-  updatedAt: "2026-12-08"
+  updatedAt: "2026-12-11"
 };
 
 window.CWM_PAPERS = [
-  // ===================== CORE PARADIGM: CODE WORLD MODELS & SURVEY (28) =====================
+  // ===================== CORE PARADIGM: CODE WORLD MODELS & SURVEY (34) =====================
+  {
+    id: "codev",
+    name: "CodeV",
+    title: "CodeV: Taming Video Generation via Agentic Coding",
+    venue: "arXiv 26.12",
+    date: "2026-12-04",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: 48,
+    repo: "robingg1/CodeV",
+    summary: "腾讯 Online Video BU 提出分层 Agentic Coding 管线，借助 Three.js 构建并校验白模/粘土 3D 时空代理，再由微调 MiniMax-H3 通用代理渲染器合成高保真视频，同步发布 CodeVid-Bench。",
+    cover: "assets/covers/codev.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.07890",
+      code: "https://github.com/robingg1/CodeV",
+      project: "https://codev-project.github.io/"
+    }
+  },
+  {
+    id: "vidu-s3",
+    name: "Vidu S3",
+    title: "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    venue: "arXiv 26.12",
+    date: "2026-12-04",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: 1200,
+    repo: "shengshu-ai/Vidu-S3",
+    summary: "生数科技与清华大学推出实时流式 MoE 视频生成架构，其中 Vidu S3-Game 由 Coding Agent 实时编写更新可执行游戏代码，流式视频模型同步渲染多风格及双目立体交互画面。",
+    cover: "assets/covers/vidu-s3.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.05429",
+      code: "https://github.com/shengshu-ai/Vidu-S3",
+      model: "https://huggingface.co/GensPI/Vidu-S3"
+    }
+  },
+  {
+    id: "awakenwm",
+    name: "AwakenWM",
+    title: "AwakenWM: Scaling Video World Models by Eliciting Broad Visual Dynamics",
+    venue: "arXiv 26.12",
+    date: "2026-12-04",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: "WWWsy03/AwakenWM",
+    summary: "北大、ByteDance 与 CUHK 提出 Broad-to-Precise (B2P) 训练框架和 World-Oriented Agentic Data Engine (W-ADE)，借助智能体数据引擎激发广泛视觉动力学先验以扩展交互视频世界模型。",
+    cover: "assets/covers/awakenwm.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.05175",
+      code: "https://github.com/WWWsy03/AwakenWM"
+    }
+  },
   {
     id: "driveblox",
     name: "DriveBlox",
@@ -23,6 +76,24 @@ window.CWM_PAPERS = [
     }
   },
   {
+    id: "unboundrun",
+    name: "UnboundRun",
+    title: "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+    venue: "arXiv 26.12",
+    date: "2026-12-02",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: "YeyingLab/UnboundRun",
+    summary: "YeyingLab 结合 Agent 引导的跑酷赛道扩展、白盒低模条件的 2-step 因果渲染器与基于精确引擎几何的免训练 3D 可见性引导记忆机制，实现 40 FPS 实时无尽交互生成。",
+    cover: "assets/covers/unboundrun.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.02942",
+      code: "https://github.com/YeyingLab/UnboundRun",
+      model: "https://huggingface.co/YeyingLab/UnboundRun"
+    }
+  },
+  {
     id: "fastcwm",
     name: "FastCWM",
     title: "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
@@ -36,6 +107,25 @@ window.CWM_PAPERS = [
     cover: "assets/covers/fastcwm.jpg",
     links: {
       paper: "https://arxiv.org/abs/2612.01144"
+    }
+  },
+  {
+    id: "proxycam",
+    name: "ProxyCam",
+    title: "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+    venue: "arXiv 26.12",
+    date: "2026-12-01",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: "SeonggwanKo/ProxyCam",
+    summary: "无需稠密场景重建，利用多模态大模型构建粗粒度动态 3D 原语代理与源/目标相机轨迹条件，通过 LoRA 微调视频扩散模型实现极端视角切换与遮挡区域一致生成。",
+    cover: "assets/covers/proxycam.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.00794",
+      code: "https://github.com/SeonggwanKo/ProxyCam",
+      project: "https://seonggwanko.github.io/projects/proxycam/",
+      model: "https://huggingface.co/sgko1/proxycam"
     }
   },
   {
@@ -268,6 +358,23 @@ window.CWM_PAPERS = [
     }
   },
   {
+    id: "contextrenderer",
+    name: "ContextRenderer",
+    title: "ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds",
+    venue: "arXiv 26.11",
+    date: "2026-11-19",
+    category: "core",
+    subcategory: "Code World Models",
+    stars: null,
+    repo: null,
+    summary: "面向交互式游戏世界的动态上下文自回归视频扩散渲染框架，着力提升跨代理表示与动态场景演化下的视觉连贯性。",
+    cover: "assets/covers/contextrenderer.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.25838",
+      project: "https://rainzor.github.io/contextrenderer/"
+    }
+  },
+  {
     id: "worldruler",
     name: "WorldRuler",
     title: "WorldRuler: Interactive World Modeling under Configurable Rules",
@@ -293,7 +400,7 @@ window.CWM_PAPERS = [
     date: "2026-11-17",
     category: "core",
     subcategory: "Code World Models",
-    stars: 468,
+    stars: 532,
     repo: "inclusionAI/CodeWorldModel",
     summary: "提出 Invoker-Render 与 Progressive Forcing，兼容多粒度结构 Proxy 输入并支持 4 步因果流式渲染，实现 30 分钟级无漂移无限长程可控生成。",
     cover: "assets/covers/cwm2.jpg",
@@ -366,7 +473,7 @@ window.CWM_PAPERS = [
     date: "2026-10-20",
     category: "core",
     subcategory: "Code World Models",
-    stars: 423,
+    stars: 442,
     repo: "Enderfga/SolarRenderer",
     summary: "基于冻结 MiniMax-H3（33B）+ 轻量控制 LoRA 实现 4 步少步生成式参考渲染，可将任意灰盒/语义/深度/手绘结构视频转为高保真流式视频。",
     cover: "assets/covers/solarrenderer.jpg",
@@ -384,7 +491,7 @@ window.CWM_PAPERS = [
     date: "2026-10-20",
     category: "core",
     subcategory: "Code World Models",
-    stars: 3006,
+    stars: 3100,
     repo: "SkyworkAI/Matrix-Game",
     summary: "轻量可执行引擎维护物理规则并输出低模 RGB Proxy，蒸馏 Wan2.2 因果视频渲染器以 480p@60FPS 实时渲染，并支持 Coding Agent 自然语言改图改逻辑。",
     cover: "assets/covers/matrix-game-4.jpg",
@@ -420,7 +527,7 @@ window.CWM_PAPERS = [
     date: "2026-10-15",
     category: "core",
     subcategory: "Code World Models",
-    stars: 472,
+    stars: 482,
     repo: "VAST-AI-Research/EdenLive",
     summary: "VAST AI 开源的 5B/14B 实时神经渲染器，单卡 720p@24+FPS 将 3D 灰盒、法线或任意参考视频流式渲染为写实交互世界。",
     cover: "assets/covers/edenlive.jpg",
@@ -439,7 +546,7 @@ window.CWM_PAPERS = [
     date: "2026-10-08",
     category: "core",
     subcategory: "Code World Models",
-    stars: 230,
+    stars: 240,
     repo: "MirroS-Lab/AgentGarten",
     summary: "坚持“Code owns rules, Renderer owns pixels”理念，提出 Adversarial Forcing 训练共享神经渲染器，并让智能体通过 Playbook 持续演化。",
     cover: "assets/covers/agentgarten.jpg",
@@ -502,7 +609,25 @@ window.CWM_PAPERS = [
     }
   },
 
-  // ===================== DATASETS & BENCHMARKS (19) =====================
+  // ===================== DATASETS & BENCHMARKS (21) =====================
+  {
+    id: "worldrender",
+    name: "WorldRender",
+    title: "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    venue: "arXiv 26.12",
+    date: "2026-12-07",
+    category: "benchmarks",
+    subcategory: "Datasets & Benchmarks",
+    stars: 109,
+    repo: "TencentARC/WorldRender",
+    summary: "Tencent ARC 等发布多模态多保真度代理世界建模数据集与重访记忆基准，配对 RGB 视频与三级 LOD 彩色/白模 3D Proxy 及深度/法线/光流/材质缓冲，并提出几何引导记忆机制。",
+    cover: "assets/covers/worldrender.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.11702",
+      code: "https://github.com/TencentARC/WorldRender",
+      project: "https://luocfprime.github.io/WorldRender/"
+    }
+  },
   {
     id: "previsworld",
     name: "PrevisWorld",
@@ -735,6 +860,23 @@ window.CWM_PAPERS = [
     }
   },
   {
+    id: "vibeprevisbench",
+    name: "VibePrevisBench",
+    title: "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+    venue: "arXiv 26.11",
+    date: "2026-11-12",
+    category: "benchmarks",
+    subcategory: "Benchmarks",
+    stars: 23,
+    repo: "vibeprevisbench/vibeprevisbench",
+    summary: "KlingAI Research 推出的 4D 场景代码生成基准，系统评测 11 个前沿 Coding Agent 将文本与视觉创意编译为多镜头可执行 Blender 场景及 Proxy 视频以驱动下游视频生成的能力。",
+    cover: "assets/covers/vibeprevisbench.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2611.15789",
+      code: "https://github.com/vibeprevisbench/vibeprevisbench"
+    }
+  },
+  {
     id: "worldfoundry",
     name: "WorldFoundry",
     title: "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
@@ -742,7 +884,7 @@ window.CWM_PAPERS = [
     date: "2026-11-07",
     category: "benchmarks",
     subcategory: "Benchmarks",
-    stars: 379,
+    stars: 380,
     repo: "OpenEnvision/WorldFoundry",
     summary: "面向生成式世界模型、3D 系统与具身交互闭环的统一开源评测基础设施与标准化基准平台。",
     cover: "assets/covers/worldfoundry.jpg",
@@ -776,7 +918,7 @@ window.CWM_PAPERS = [
     date: "2026-10-14",
     category: "benchmarks",
     subcategory: "Benchmarks",
-    stars: 351,
+    stars: 355,
     repo: "QwenLM/BlenderWorld",
     summary: "223 项真实参考（文/图/视频/规格）驱动的 Blender 3D 创作基准，通过多视角渲染与细粒度 Rubric 评测视觉 Coding Agent。",
     cover: "assets/covers/blenderworld.jpg",
@@ -836,7 +978,109 @@ window.CWM_PAPERS = [
     }
   },
 
-  // ===================== EXTENDED DIRECTIONS (16) =====================
+  // ===================== EXTENDED DIRECTIONS (22) =====================
+  {
+    id: "spatialrt",
+    name: "SpatialRT",
+    title: "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+    venue: "arXiv 26.12",
+    date: "2026-12-09",
+    category: "extended",
+    subcategory: "Executable 3D & Mesh",
+    stars: 25,
+    repo: "xkqin/SpatialRT",
+    summary: "上海人工智能实验室 IPEC 推出纯 CUDA 渲染引擎与城市级交互环境 SpatialWorld，将物理引擎（UE5/Isaac Lab/MuJoCo）与视觉渲染彻底解耦，单卡支持 65,535 并发世界超百万 FPS。",
+    cover: "assets/covers/spatialrt.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.14607",
+      code: "https://github.com/xkqin/SpatialRT"
+    }
+  },
+  {
+    id: "st-cwm",
+    name: "ST-CWM",
+    title: "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
+    venue: "arXiv 26.12",
+    date: "2026-12-07",
+    category: "extended",
+    subcategory: "Code-Driven Video & Game",
+    stars: null,
+    repo: "AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode",
+    summary: "时空代码世界模型通过统一可编辑任务规则契约同步合成机器人控制、条件化视频生成并校验时空执行约束，借助未遮挡任务表面投影钳位冻结视频生成器隐变量，保证规则一致。",
+    cover: "assets/covers/st-cwm.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.10326",
+      code: "https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode"
+    }
+  },
+  {
+    id: "code-any-shape",
+    name: "Code Any Shape",
+    title: "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    venue: "arXiv 26.12",
+    date: "2026-12-07",
+    category: "extended",
+    subcategory: "Executable 3D & Mesh",
+    stars: 65,
+    repo: "dyfcalid/code-any-shape",
+    summary: "JHU/Stanford 等提出可在 Blender 原生执行的通用函数几何语言 GeoFunc，用 4B VLM 单次前向将单图直接编译为可编辑 3D 程序（推理成本降约 200×），开源 CAS-600K 与 CAS-Bench。",
+    cover: "assets/covers/code-any-shape.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.11712",
+      code: "https://github.com/dyfcalid/code-any-shape",
+      project: "https://dyfcalid.github.io/code-any-shape/"
+    }
+  },
+  {
+    id: "coding2anything",
+    name: "Coding2Anything",
+    title: "Coding2Anything: A Production Paradigm for Coding Agents in Interactive Worlds and Physical Control",
+    venue: "arXiv 26.12",
+    date: "2026-12-06",
+    category: "extended",
+    subcategory: "Code-Driven Video & Game",
+    stars: 13,
+    repo: "OpenDCAI/Coding2Anything",
+    summary: "北京大学等系统总结 Coding Agent 以可执行代码为统一接口，面向交互式世界构建、媒体视频制作与物理控制等七大领域的生产范式。",
+    cover: "assets/covers/coding2anything.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.11844",
+      code: "https://github.com/OpenDCAI/Coding2Anything"
+    }
+  },
+  {
+    id: "building-nyc-agents",
+    name: "Building NYC with Agents",
+    title: "Building New York City with Agents",
+    venue: "arXiv 26.12",
+    date: "2026-12-03",
+    category: "extended",
+    subcategory: "Executable 3D & Mesh",
+    stars: null,
+    repo: null,
+    summary: "Stanford 与 Google Research/DeepMind 利用多模态接地与分层建筑 SDK 驱动 Coding Agent 重建曼哈顿中城等城区的可执行 3D 建筑程序，提出 Harness Evolving 蒸馏可复用技能库。",
+    cover: "assets/covers/building-nyc-agents.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.07444",
+      project: "https://kyleleey.github.io/city_agent_web"
+    }
+  },
+  {
+    id: "proxy2policy",
+    name: "Proxy2Policy",
+    title: "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
+    venue: "arXiv 26.12",
+    date: "2026-12-01",
+    category: "extended",
+    subcategory: "Code-Driven Video & Game",
+    stars: null,
+    repo: null,
+    summary: "南方科技大学与三星提出将单张 RGB-D 演示合成解耦为两阶段：由 VLM Agent 在简化 3D 代理场景中完成交互轨迹与物理仿真，再交由视频生成模型渲染高保真视觉观测以训练策略。",
+    cover: "assets/covers/proxy2policy.svg",
+    links: {
+      paper: "https://arxiv.org/abs/2612.00289"
+    }
+  },
   {
     id: "wrap",
     name: "WRAP",
@@ -1068,7 +1312,7 @@ window.CWM_PAPERS = [
     date: "2026-08-26",
     category: "extended",
     subcategory: "Executable 3D & Mesh",
-    stars: 495,
+    stars: 503,
     repo: "SpatiaOS/Procedura",
     summary: "以冻结 LLM 编写带类型化连接约束（Mates）与编译/接触校验栈的参数化装配代码，实现可编辑、可仿真的部件级 3D Shape-as-Code。",
     cover: "assets/covers/procedura.jpg",
@@ -1086,7 +1330,7 @@ window.CWM_PAPERS = [
     date: "2026-08-05",
     category: "extended",
     subcategory: "Executable 3D & Mesh",
-    stars: 1485,
+    stars: 1500,
     repo: "Tencent-Hunyuan/Hunyuan3D-WorldClaw",
     summary: "腾讯混元推出的大规模全智能体 3D 开放世界生成框架，通过 Blender MCP 编排地形、语义布局与 Hunyuan3D 资产并执行渲染-检视自纠错闭环。",
     cover: "assets/covers/worldclaw.jpg",
